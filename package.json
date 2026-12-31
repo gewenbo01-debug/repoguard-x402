@@ -1,0 +1,31 @@
+{
+  "name": "repoguard-x402",
+  "version": "1.0.0",
+  "description": "Zero-dependency APT/Docker/pip/npm package-repo TLS & GPG trust auditor, live mirror cert/InRelease probe, and DEB822 Signed-By hardening engine via x402 ($0.01 Base USDC), MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "repoguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "apt",
+    "ubuntu",
+    "deb822",
+    "tls-expiry",
+    "supply-chain-security",
+    "dockerfile",
+    "gpg-keyring",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
