@@ -1,5 +1,7 @@
 # RepoGuard x402 · Package-Repo TLS Expiry, APT Trust-Bypass & DEB822 Supply-Chain Firewall
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-repoguard-x402-5e7694f0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-repoguard-x402-5e7694f0)
+
 Zero-dependency 10-rule auditor (`RPO-01..RPO-10`) for `Dockerfile`, DEB822 `ubuntu.sources`, `sources.list`, `apt.conf`, `pip.conf`, `.npmrc`, and GitHub Actions workflows, paired with an SSRF-safe live TLS + APT `InRelease` `Valid-Until` mirror probe and pinned DEB822 `Signed-By` generator over REST, x402 Base USDC (`$0.01`), Streamable HTTP MCP, and local `stdio` CLI.
 
 ## Links
